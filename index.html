@@ -17,12 +17,12 @@
         var ctx = canvas.getContext("2d");
 
         ctx.beginPath();
-        ctx.rect(canvas.width/3, canvas.height/3, 100, 40);
+        ctx.rect(canvas.width/2 - 50, canvas.height/2 - 20, 100, 40);
         ctx.strokeStyle = "rgba(0, 0, 255, 0.5)";
         ctx.stroke();
         ctx.font = "16px Arial";
         ctx.fillStyle = "#0095DD";
-        ctx.fillText("START", canvas.width/3+24, canvas.height/3+26);
+        ctx.fillText("START", canvas.width/2 - 26, canvas.height/2 + 5);
         ctx.closePath();
 
         let x = canvas.width/2;
